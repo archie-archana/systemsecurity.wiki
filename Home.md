@@ -29,6 +29,22 @@ user2:
 
 ![image](https://github.com/archie-archana/systemsecurity/assets/140914702/a70079ca-a447-499e-b175-524e9fec4631)
 
+5) Do the necessary steps if required (editing ssh config files and restarting the service,
+providing permissions for .ssh and .ssh/ authorized_keys etc..)
+
+all permission given 
+
+
+6
+
+![image](https://github.com/archie-archana/systemsecurity/assets/140914702/baacb158-d28b-4987-91ab-60ba41550596)
+
+7
+
+![image](https://github.com/archie-archana/systemsecurity/assets/140914702/bdea843f-4832-4da2-9863-7533db2f8351)
+
+
+
 8) Write a script remoteshell.sh which will do the following sub-tasks
 a) Printing the name of current login user
 b) This step is done based on your roll number. Run a makefile that prints the
