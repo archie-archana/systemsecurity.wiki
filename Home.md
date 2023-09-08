@@ -26,5 +26,6 @@ number is (Prime (odd roll number)/Palindrome (even roll number)) using a binary
 c) Copy the binary file (Prime/Palindrome) to the home directory of user yourrollnumbercoimbatore using scp.
 d) Using ssh, log in to yourrollnumbercoimbatore and remotely execute the commands for printing the name of current login user and executing the binary file (Prime/Palindrome).
 
-![image](https://github.com/archie-archana/systemsecurity/assets/140914702/5f66c0d5-09aa-4a4c-9819-d6b118ba1213)
-![image](https://github.com/archie-archana/systemsecurity/assets/140914702/f4a8ed96-af64-4716-b587-ff4c28d84a3d)
+![image](https://github.com/archie-archana/systemsecurity/assets/140914702/ba3018f1-f8b6-44da-b6a6-054507a68f86)
+![image](https://github.com/archie-archana/systemsecurity/assets/140914702/c7bfa1f3-c860-4758-a693-e7bff94de291)
+
