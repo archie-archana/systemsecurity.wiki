@@ -40,6 +40,7 @@ all permission given
 ![image](https://github.com/archie-archana/systemsecurity/assets/140914702/baacb158-d28b-4987-91ab-60ba41550596)
 
 7
+ su cys005cbe@10.0.2.15
 
 ![image](https://github.com/archie-archana/systemsecurity/assets/140914702/bdea843f-4832-4da2-9863-7533db2f8351)
 
